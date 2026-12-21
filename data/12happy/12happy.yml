@@ -1,0 +1,13 @@
+name: "12happy"
+description: "12happy is hosted uptime monitoring with public status pages, on your own domain on paid plans. By default a failure is confirmed from a second location before anyone is alerted. A free plan covers 50 monitors; the Agency plan adds a workspace per client and a branded monthly or weekly report for each client."
+source_url: "https://www.12hpy.com/"
+category: "Status Communication"
+tags:
+  - "freemium"
+  - "status-pages"
+  - "uptime"
+  - "monitoring"
+  - "customer-communication"
+icon_url: "https://icons.duckduckgo.com/ip3/www.12hpy.com.ico"
+markdown: "## Overview\n\n12happy checks websites, APIs, servers and cron jobs from New York, Amsterdam and Tel Aviv and publishes public status pages. By default a failure is confirmed from a second location before anyone is alerted.\n\n## Features\n\n- Public status pages with 90 days of uptime, on your own domain on paid plans\n- Past incidents on the status page, and maintenance windows (once or repeating)\n- Alerts by email, Slack, Telegram and push to the iPhone and Android apps; SMS and webhooks on paid plans\n- Agency plan: a separate workspace and branding for each client, and a monthly or weekly PDF and email report to each client, with your logo\n\n## Pricing\n\n- Free: 50 monitors, checked every 5 minutes\n- Pro: $15 a month ($12 billed yearly)\n- Agency: $49 a month ($39 billed yearly)\n\n## Links\n\n- Website: <https://www.12hpy.com/>\n"
+updated_at: "2026-12-21 20:25"
